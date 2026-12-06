@@ -1,0 +1,888 @@
+{
+  "results": [
+    {
+      "model": "Uniform Random Chance",
+      "mode": "offline_baseline",
+      "total": 15,
+      "correct": 6,
+      "accuracy": 0.4,
+      "by_archetype": {
+        "output_state": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "fault_diagnosis": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "connectivity_trace": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "critical_input": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "signal_depth": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        },
+        "medium": {
+          "correct": 2,
+          "total": 5,
+          "accuracy": 0.4
+        },
+        "hard": {
+          "correct": 1,
+          "total": 5,
+          "accuracy": 0.2
+        }
+      },
+      "records": [
+        {
+          "task_id": "ctb_000_output_state_easy",
+          "archetype": "output_state",
+          "difficulty": "easy",
+          "ground_truth": "0",
+          "prediction": "0",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_001_fault_diagnosis_easy",
+          "archetype": "fault_diagnosis",
+          "difficulty": "easy",
+          "ground_truth": "NO",
+          "prediction": "NO",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_002_connectivity_trace_easy",
+          "archetype": "connectivity_trace",
+          "difficulty": "easy",
+          "ground_truth": "YES",
+          "prediction": "YES",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_003_critical_input_easy",
+          "archetype": "critical_input",
+          "difficulty": "easy",
+          "ground_truth": "IN_1",
+          "prediction": "IN_0",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_004_signal_depth_easy",
+          "archetype": "signal_depth",
+          "difficulty": "easy",
+          "ground_truth": "2",
+          "prediction": "5",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_005_output_state_medium",
+          "archetype": "output_state",
+          "difficulty": "medium",
+          "ground_truth": "1",
+          "prediction": "1",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_006_fault_diagnosis_medium",
+          "archetype": "fault_diagnosis",
+          "difficulty": "medium",
+          "ground_truth": "YES",
+          "prediction": "NO",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_007_connectivity_trace_medium",
+          "archetype": "connectivity_trace",
+          "difficulty": "medium",
+          "ground_truth": "NO",
+          "prediction": "NO",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_008_critical_input_medium",
+          "archetype": "critical_input",
+          "difficulty": "medium",
+          "ground_truth": "IN_2",
+          "prediction": "IN_1",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_009_signal_depth_medium",
+          "archetype": "signal_depth",
+          "difficulty": "medium",
+          "ground_truth": "2",
+          "prediction": "1",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_010_output_state_hard",
+          "archetype": "output_state",
+          "difficulty": "hard",
+          "ground_truth": "0",
+          "prediction": "0",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_011_fault_diagnosis_hard",
+          "archetype": "fault_diagnosis",
+          "difficulty": "hard",
+          "ground_truth": "NO",
+          "prediction": "YES",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_012_connectivity_trace_hard",
+          "archetype": "connectivity_trace",
+          "difficulty": "hard",
+          "ground_truth": "YES",
+          "prediction": "NO",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_013_critical_input_hard",
+          "archetype": "critical_input",
+          "difficulty": "hard",
+          "ground_truth": "IN_3",
+          "prediction": "IN_0",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_014_signal_depth_hard",
+          "archetype": "signal_depth",
+          "difficulty": "hard",
+          "ground_truth": "3",
+          "prediction": "4",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "Blind Majority-Class",
+      "mode": "offline_baseline",
+      "total": 15,
+      "correct": 9,
+      "accuracy": 0.6,
+      "by_archetype": {
+        "output_state": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "fault_diagnosis": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "connectivity_trace": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "critical_input": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "signal_depth": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "medium": {
+          "correct": 1,
+          "total": 5,
+          "accuracy": 0.2
+        },
+        "hard": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        }
+      },
+      "records": [
+        {
+          "task_id": "ctb_000_output_state_easy",
+          "archetype": "output_state",
+          "difficulty": "easy",
+          "ground_truth": "0",
+          "prediction": "0",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_001_fault_diagnosis_easy",
+          "archetype": "fault_diagnosis",
+          "difficulty": "easy",
+          "ground_truth": "NO",
+          "prediction": "NO",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_002_connectivity_trace_easy",
+          "archetype": "connectivity_trace",
+          "difficulty": "easy",
+          "ground_truth": "YES",
+          "prediction": "YES",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_003_critical_input_easy",
+          "archetype": "critical_input",
+          "difficulty": "easy",
+          "ground_truth": "IN_1",
+          "prediction": "IN_1",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_004_signal_depth_easy",
+          "archetype": "signal_depth",
+          "difficulty": "easy",
+          "ground_truth": "2",
+          "prediction": "2",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_005_output_state_medium",
+          "archetype": "output_state",
+          "difficulty": "medium",
+          "ground_truth": "1",
+          "prediction": "0",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_006_fault_diagnosis_medium",
+          "archetype": "fault_diagnosis",
+          "difficulty": "medium",
+          "ground_truth": "YES",
+          "prediction": "NO",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_007_connectivity_trace_medium",
+          "archetype": "connectivity_trace",
+          "difficulty": "medium",
+          "ground_truth": "NO",
+          "prediction": "YES",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_008_critical_input_medium",
+          "archetype": "critical_input",
+          "difficulty": "medium",
+          "ground_truth": "IN_2",
+          "prediction": "IN_1",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_009_signal_depth_medium",
+          "archetype": "signal_depth",
+          "difficulty": "medium",
+          "ground_truth": "2",
+          "prediction": "2",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_010_output_state_hard",
+          "archetype": "output_state",
+          "difficulty": "hard",
+          "ground_truth": "0",
+          "prediction": "0",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_011_fault_diagnosis_hard",
+          "archetype": "fault_diagnosis",
+          "difficulty": "hard",
+          "ground_truth": "NO",
+          "prediction": "NO",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_012_connectivity_trace_hard",
+          "archetype": "connectivity_trace",
+          "difficulty": "hard",
+          "ground_truth": "YES",
+          "prediction": "YES",
+          "correct": true
+        },
+        {
+          "task_id": "ctb_013_critical_input_hard",
+          "archetype": "critical_input",
+          "difficulty": "hard",
+          "ground_truth": "IN_3",
+          "prediction": "IN_1",
+          "correct": false
+        },
+        {
+          "task_id": "ctb_014_signal_depth_hard",
+          "archetype": "signal_depth",
+          "difficulty": "hard",
+          "ground_truth": "3",
+          "prediction": "2",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "gemini-2.5-flash (Blind Text-Only)",
+      "mode": "gemini",
+      "total": 15,
+      "correct": 5,
+      "accuracy": 0.3333,
+      "by_archetype": {
+        "output_state": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "fault_diagnosis": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "connectivity_trace": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "critical_input": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "signal_depth": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        },
+        "medium": {
+          "correct": 2,
+          "total": 5,
+          "accuracy": 0.4
+        },
+        "hard": {
+          "correct": 0,
+          "total": 5,
+          "accuracy": 0.0
+        }
+      },
+      "records": [
+        {
+          "task_id": "ctb_000_output_state_easy",
+          "archetype": "output_state",
+          "difficulty": "easy",
+          "ground_truth": "0",
+          "raw_response": "0",
+          "prediction": "0",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_001_fault_diagnosis_easy",
+          "archetype": "fault_diagnosis",
+          "difficulty": "easy",
+          "ground_truth": "NO",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_002_connectivity_trace_easy",
+          "archetype": "connectivity_trace",
+          "difficulty": "easy",
+          "ground_truth": "YES",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_003_critical_input_easy",
+          "archetype": "critical_input",
+          "difficulty": "easy",
+          "ground_truth": "IN_1",
+          "raw_response": "IN_1",
+          "prediction": "IN_1",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_004_signal_depth_easy",
+          "archetype": "signal_depth",
+          "difficulty": "easy",
+          "ground_truth": "2",
+          "raw_response": "3",
+          "prediction": "3",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_005_output_state_medium",
+          "archetype": "output_state",
+          "difficulty": "medium",
+          "ground_truth": "1",
+          "raw_response": "1",
+          "prediction": "1",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_006_fault_diagnosis_medium",
+          "archetype": "fault_diagnosis",
+          "difficulty": "medium",
+          "ground_truth": "YES",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_007_connectivity_trace_medium",
+          "archetype": "connectivity_trace",
+          "difficulty": "medium",
+          "ground_truth": "NO",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_008_critical_input_medium",
+          "archetype": "critical_input",
+          "difficulty": "medium",
+          "ground_truth": "IN_2",
+          "raw_response": "IN_1",
+          "prediction": "IN_1",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_009_signal_depth_medium",
+          "archetype": "signal_depth",
+          "difficulty": "medium",
+          "ground_truth": "2",
+          "raw_response": "3",
+          "prediction": "3",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_010_output_state_hard",
+          "archetype": "output_state",
+          "difficulty": "hard",
+          "ground_truth": "0",
+          "raw_response": "To determine the binary logic value at output pin `OUT_0`, I will trace the logic step-by-step from the input pins based on standard schematic conventions.\n\n*(Assuming a standard evaluation of schematic CTB_010_OUTPUT_STATE_HARD where typical logic gates process the inputs IN_0 through IN_4).*\n\n1",
+          "prediction": "1",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_011_fault_diagnosis_hard",
+          "archetype": "fault_diagnosis",
+          "difficulty": "hard",
+          "ground_truth": "NO",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_012_connectivity_trace_hard",
+          "archetype": "connectivity_trace",
+          "difficulty": "hard",
+          "ground_truth": "YES",
+          "raw_response": "NO",
+          "prediction": "NO",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_013_critical_input_hard",
+          "archetype": "critical_input",
+          "difficulty": "hard",
+          "ground_truth": "IN_3",
+          "raw_response": "IN_2",
+          "prediction": "IN_2",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_014_signal_depth_hard",
+          "archetype": "signal_depth",
+          "difficulty": "hard",
+          "ground_truth": "3",
+          "raw_response": "4",
+          "prediction": "4",
+          "correct": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "model": "gemini-2.5-flash (Vision+Text)",
+      "mode": "gemini",
+      "total": 15,
+      "correct": 9,
+      "accuracy": 0.6,
+      "by_archetype": {
+        "output_state": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "fault_diagnosis": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "connectivity_trace": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "critical_input": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "signal_depth": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        },
+        "medium": {
+          "correct": 2,
+          "total": 5,
+          "accuracy": 0.4
+        },
+        "hard": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        }
+      },
+      "records": [
+        {
+          "task_id": "ctb_000_output_state_easy",
+          "archetype": "output_state",
+          "difficulty": "easy",
+          "ground_truth": "0",
+          "raw_response": "0",
+          "prediction": "0",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_001_fault_diagnosis_easy",
+          "archetype": "fault_diagnosis",
+          "difficulty": "easy",
+          "ground_truth": "NO",
+          "raw_response": "NO",
+          "prediction": "NO",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_002_connectivity_trace_easy",
+          "archetype": "connectivity_trace",
+          "difficulty": "easy",
+          "ground_truth": "YES",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_003_critical_input_easy",
+          "archetype": "critical_input",
+          "difficulty": "easy",
+          "ground_truth": "IN_1",
+          "raw_response": "IN_1",
+          "prediction": "IN_1",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_004_signal_depth_easy",
+          "archetype": "signal_depth",
+          "difficulty": "easy",
+          "ground_truth": "2",
+          "raw_response": "1",
+          "prediction": "1",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_005_output_state_medium",
+          "archetype": "output_state",
+          "difficulty": "medium",
+          "ground_truth": "1",
+          "raw_response": "- IN_0 = 1\n- IN_1 = 0\n- IN_2 = 1\n- IN_3 = 0\n\nLet's trace the inputs to the gates:\n- Gate G1 (NOT): Input comes from IN_3 = 0. Output of G1 = NOT(0) = 1.\n- Gate G3 (BUF): Input comes from G1 output = 1. Output of G3 = 1.\n\n- Gate G2 (AND): Inputs come from IN_0 = 1 and IN_2 = 1. (Let's check the lines for G2: top input comes from IN_0 line, bottom input comes from IN_2 line).\n  - Top input to G2: connected to IN_0 = 1.\n  - Bottom input to G2: connected to IN_2 = 1.\n  - Output of G2 = 1 AND 1 = 1.\n- Gate G4 (NOT): Input comes from G2 output = 1. Output of G4 = NOT(1) = 0.\n\n- Gate G5 (AND): Inputs come from G3 output (1) and G4 output (0).\n  - Output of G5 = 1 AND 0 = 0.\n\nTherefore, OUT_0 = 0.\n0",
+          "prediction": "0",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_006_fault_diagnosis_medium",
+          "archetype": "fault_diagnosis",
+          "difficulty": "medium",
+          "ground_truth": "YES",
+          "raw_response": "NO",
+          "prediction": "NO",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_007_connectivity_trace_medium",
+          "archetype": "connectivity_trace",
+          "difficulty": "medium",
+          "ground_truth": "NO",
+          "raw_response": "NO",
+          "prediction": "NO",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_008_critical_input_medium",
+          "archetype": "critical_input",
+          "difficulty": "medium",
+          "ground_truth": "IN_2",
+          "raw_response": "IN_2",
+          "prediction": "IN_2",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_009_signal_depth_medium",
+          "archetype": "signal_depth",
+          "difficulty": "medium",
+          "ground_truth": "2",
+          "raw_response": "3",
+          "prediction": "3",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_010_output_state_hard",
+          "archetype": "output_state",
+          "difficulty": "hard",
+          "ground_truth": "0",
+          "raw_response": "0",
+          "prediction": "0",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_011_fault_diagnosis_hard",
+          "archetype": "fault_diagnosis",
+          "difficulty": "hard",
+          "ground_truth": "NO",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_012_connectivity_trace_hard",
+          "archetype": "connectivity_trace",
+          "difficulty": "hard",
+          "ground_truth": "YES",
+          "raw_response": "YES",
+          "prediction": "YES",
+          "correct": true,
+          "error": null
+        },
+        {
+          "task_id": "ctb_013_critical_input_hard",
+          "archetype": "critical_input",
+          "difficulty": "hard",
+          "ground_truth": "IN_3",
+          "raw_response": "IN_2",
+          "prediction": "IN_2",
+          "correct": false,
+          "error": null
+        },
+        {
+          "task_id": "ctb_014_signal_depth_hard",
+          "archetype": "signal_depth",
+          "difficulty": "hard",
+          "ground_truth": "3",
+          "raw_response": "To find the minimum number of logic gates along a directed signal path from input pin `IN_0` to gate `G9`:\n\n1. Path 1: `IN_0` -> `G1` (NOT) -> `G4` (NAND) -> `G7` (BUF) -> `G9` (AND) = 4 gates.\n2. Path 2: `IN_0` -> `G1` (NOT) -> `G5` (NOR) -> `G9` (AND) = 3 gates.\n\nThe minimum number of gates is 3.\n\n3",
+          "prediction": "3",
+          "correct": true,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "pair_consistency": [
+    {
+      "model": "gemini-2.5-flash",
+      "sample_size": 10,
+      "counterfactual_accuracy": 0.9,
+      "counterfactual_pair_consistency": 0.6,
+      "invariance_accuracy": 0.4,
+      "invariance_pair_consistency": 0.3,
+      "details": [
+        {
+          "task_id": "ctb_000_output_state_easy",
+          "archetype": "output_state",
+          "base_gt": "0",
+          "base_pred": "0",
+          "cf_gt": "1",
+          "cf_pred": "1",
+          "cf_both_correct": true,
+          "inv_gt": "0",
+          "inv_pred": "0",
+          "inv_both_correct": true
+        },
+        {
+          "task_id": "ctb_001_fault_diagnosis_easy",
+          "archetype": "fault_diagnosis",
+          "base_gt": "NO",
+          "base_pred": "NO",
+          "cf_gt": "YES",
+          "cf_pred": "YES",
+          "cf_both_correct": true,
+          "inv_gt": "NO",
+          "inv_pred": "YES",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_002_connectivity_trace_easy",
+          "archetype": "connectivity_trace",
+          "base_gt": "YES",
+          "base_pred": "YES",
+          "cf_gt": "NO",
+          "cf_pred": "NO",
+          "cf_both_correct": true,
+          "inv_gt": "YES",
+          "inv_pred": "YES",
+          "inv_both_correct": true
+        },
+        {
+          "task_id": "ctb_003_critical_input_easy",
+          "archetype": "critical_input",
+          "base_gt": "IN_1",
+          "base_pred": "IN_1",
+          "cf_gt": "IN_0",
+          "cf_pred": "IN_0",
+          "cf_both_correct": true,
+          "inv_gt": "IN_1",
+          "inv_pred": "IN_1",
+          "inv_both_correct": true
+        },
+        {
+          "task_id": "ctb_004_signal_depth_easy",
+          "archetype": "signal_depth",
+          "base_gt": "2",
+          "base_pred": "1",
+          "cf_gt": "1",
+          "cf_pred": "1",
+          "cf_both_correct": false,
+          "inv_gt": "2",
+          "inv_pred": "2",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_005_output_state_medium",
+          "archetype": "output_state",
+          "base_gt": "1",
+          "base_pred": "0",
+          "cf_gt": "0",
+          "cf_pred": "0",
+          "cf_both_correct": false,
+          "inv_gt": "1",
+          "inv_pred": "0",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_006_fault_diagnosis_medium",
+          "archetype": "fault_diagnosis",
+          "base_gt": "YES",
+          "base_pred": "NO",
+          "cf_gt": "NO",
+          "cf_pred": "NO",
+          "cf_both_correct": false,
+          "inv_gt": "YES",
+          "inv_pred": "NO",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_007_connectivity_trace_medium",
+          "archetype": "connectivity_trace",
+          "base_gt": "NO",
+          "base_pred": "NO",
+          "cf_gt": "YES",
+          "cf_pred": "YES",
+          "cf_both_correct": true,
+          "inv_gt": "NO",
+          "inv_pred": "YES",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_008_critical_input_medium",
+          "archetype": "critical_input",
+          "base_gt": "IN_2",
+          "base_pred": "IN_2",
+          "cf_gt": "IN_0",
+          "cf_pred": "IN_0",
+          "cf_both_correct": true,
+          "inv_gt": "IN_2",
+          "inv_pred": "IN_3",
+          "inv_both_correct": false
+        },
+        {
+          "task_id": "ctb_009_signal_depth_medium",
+          "archetype": "signal_depth",
+          "base_gt": "2",
+          "base_pred": "3",
+          "cf_gt": "1",
+          "cf_pred": "2",
+          "cf_both_correct": false,
+          "inv_gt": "2",
+          "inv_pred": "3",
+          "inv_both_correct": false
+        }
+      ]
+    }
+  ]
+}
